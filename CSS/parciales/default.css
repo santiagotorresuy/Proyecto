@@ -1,0 +1,19 @@
+ol {
+    list-style-type: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.inline {
+    display: inline;
+    padding-inline: 40px;
+    background-color: skyblue;
+}

@@ -1,0 +1,47 @@
+.header {
+    height: fit-content;
+    text-align: center;
+    background-color: bisque;
+    width: 100%;
+}
+
+.header_h1 {
+    font-size: 70px;
+    padding-top: 6vh;
+    padding-bottom: 4vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: skyblue;
+}
+
+.header_nav {
+    position: sticky;
+    top: 2rem;
+}
+
+.header_h1_ul {
+    background-color: green;
+    padding: 5px;
+    font-size: 70px;
+    text-align: center;
+}
+
+.main_div1 {
+    background-color: red;
+    color: white;
+    text-align: center;
+    height: 30rem;
+}
+
+.main_div2 {
+    background-color: violet;
+    color: white;
+    text-align: center;
+    height: 30rem;
+}
+
+.main_div3 {
+    background-color: orange;
+    color: white;
+    text-align: center;
+    height: 30rem;
+}
