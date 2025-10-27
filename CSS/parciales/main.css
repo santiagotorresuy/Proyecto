@@ -1,0 +1,33 @@
+.main_h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.header_h1_ul {
+    background-color: green;
+    padding: 5px;
+    font-size: 70px;
+    text-align: center;
+    position: relative;
+}
+
+.main_div1 {
+    background-image: url("../../vistas/fondo_1.jpg");
+    color: white;
+    text-align: center;
+    height: 30rem;
+}
+
+.main_div2 {
+    background-image: url("../../vistas/fondo_2.jpg");    
+    color: white;
+    text-align: center;
+    height: 30rem;
+}
+
+.main_div3 {
+    background-image: url("../../vistas/fondo_3.jpg");   
+    color: white;
+    text-align: center;
+    height: 30rem;
+}

@@ -16,32 +16,9 @@
 .header_nav {
     position: sticky;
     top: 2rem;
+    z-index: 1111;
 }
 
-.header_h1_ul {
-    background-color: green;
-    padding: 5px;
-    font-size: 70px;
-    text-align: center;
-}
 
-.main_div1 {
-    background-color: red;
-    color: white;
-    text-align: center;
-    height: 30rem;
-}
 
-.main_div2 {
-    background-color: violet;
-    color: white;
-    text-align: center;
-    height: 30rem;
-}
 
-.main_div3 {
-    background-color: orange;
-    color: white;
-    text-align: center;
-    height: 30rem;
-}

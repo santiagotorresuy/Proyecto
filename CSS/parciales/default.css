@@ -12,8 +12,8 @@ a {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-.inline {
-    display: inline;
-    padding-inline: 40px;
-    background-color: skyblue;
+p {
+    font-size: 2rem;
+    text-align: center;
+    width: 80%;
 }

@@ -1,0 +1,15 @@
+.inline {
+    display: inline;
+    padding-inline: 40px;
+    background-color: skyblue;
+}
+
+.parallax{
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size:  cover;
+	height:30rem;
+	max-width: 100%;
+	position: relative
+}
